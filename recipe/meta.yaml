@@ -1,6 +1,6 @@
 {% set python_min = "3.12" %}
 {% set name = "arraylake" %}
-{% set version = "1.9.0" %}
+{% set version = "1.10.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/arraylake-{{ version }}.tar.gz
-  sha256: 3958a88519545317d8854e6faacdb7cd6ed151614fe529d693888043751a2a95
+  sha256: 18be15840656bbd416779ea64c1cd75629f94cd9711e674615ad623e3c29e2d5
 
 build:
   noarch: python
